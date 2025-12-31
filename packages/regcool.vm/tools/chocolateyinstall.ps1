@@ -5,6 +5,6 @@ $toolName = 'RegCool'
 $category = VM-Get-Category($MyInvocation.MyCommand.Definition)
 
 $zipUrl = 'https://kurtzimmermann.com/files/RegCoolX64.zip'
-$zipSha256 = '5eace9afcac9fe874aa507f6e9350b35c470bea96829951241ec0abfc76c781a'
+$zipSha256 = 'c23a0e16ccfb62d16dc722550f494ddf71f41f866c2ea12019175d09d2af5744'
 
 VM-Install-From-Zip $toolName $category $zipUrl -zipSha256 $zipSha256 -consoleApp $false -innerFolder $false
